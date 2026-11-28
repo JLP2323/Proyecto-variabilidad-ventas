@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="as" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#334155"/></marker><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#dc2626"/></marker><marker id="ap" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#7c3aed"/></marker><marker id="ao" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#d97706"/></marker></defs>
+<rect width="1120" height="560" fill="#ffffff"/>
+<text x="560.0" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Modelo de Características (Feature Model) – Sistema de Ventas</text>
+<rect x="40" y="440" width="520" height="96" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="54" y="462" font-size="13" font-weight="700" fill="#334155">Leyenda y restricciones</text>
+<text x="54" y="484" font-size="12.5" fill="#334155">Obligatoria = presente en toda variante  |  Opcional = depende de la variante</text>
+<text x="54" y="502" font-size="12.5" fill="#334155">Restricciones (variants.json → dependencies):</text>
+<text x="54" y="520" font-size="12.5" fill="#334155">  export ⇒ reports   |   discounts ⇒ sales</text>
+<rect x="580" y="440" width="500" height="96" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="594" y="462" font-size="13" font-weight="700" fill="#334155">Configuraciones válidas</text>
+<text x="594" y="484" font-size="12.5" fill="#334155">basic    : login, products, sales, customers</text>
+<text x="594" y="502" font-size="12.5" fill="#334155">premium: login, products, sales, customers, reports, discounts, export</text>
+<text x="594" y="520" font-size="12.5" fill="#334155">Selección con VITE_APP_VARIANT=basic | premium</text>
+<path d="M560.0,126 L105.0,230" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#as)"/>
+<path d="M560.0,126 L255.0,230" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#as)"/>
+<path d="M560.0,126 L405.0,230" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#as)"/>
+<path d="M560.0,126 L555.0,230" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#as)"/>
+<path d="M560.0,126 L705.0,230" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<path d="M560.0,126 L855.0,230" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<path d="M560.0,126 L1005.0,230" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<path d="M855.0,286 Q780.0,400 705.0,286" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ap)"/>
+<rect x="747.0" y="332.0" width="66" height="20" rx="4" fill="#fff" opacity="0.95"/><text x="780.0" y="347.0" text-anchor="middle" font-size="12" font-style="italic" fill="#7c3aed">requiere</text>
+<path d="M1005.0,286 Q705.0,350 405.0,286" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ap)"/>
+<rect x="672.0" y="307.0" width="66" height="20" rx="4" fill="#fff" opacity="0.95"/><text x="705.0" y="322.0" text-anchor="middle" font-size="12" font-style="italic" fill="#7c3aed">requiere</text>
+<rect x="410" y="70" width="300" height="56" rx="10" fill="#4f46e5" stroke="#3730a3" stroke-width="2"/>
+<text x="560.0" y="94.0" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">Sistema de Ventas</text>
+<text x="560.0" y="112.0" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">(Línea de producto)</text>
+<rect x="40" y="230" width="130" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="105.0" y="254.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">login</text>
+<text x="105.0" y="272.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0f172a">«obligatoria»</text>
+<rect x="190" y="230" width="130" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="255.0" y="254.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">products</text>
+<text x="255.0" y="272.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0f172a">«obligatoria»</text>
+<rect x="340" y="230" width="130" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="405.0" y="254.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">sales</text>
+<text x="405.0" y="272.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0f172a">«obligatoria»</text>
+<rect x="490" y="230" width="130" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="555.0" y="254.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">customers</text>
+<text x="555.0" y="272.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0f172a">«obligatoria»</text>
+<rect x="640" y="230" width="130" height="56" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="705.0" y="254.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">reports</text>
+<text x="705.0" y="272.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0f172a">«opcional»</text>
+<rect x="790" y="230" width="130" height="56" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="855.0" y="254.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">export</text>
+<text x="855.0" y="272.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0f172a">«opcional»</text>
+<rect x="940" y="230" width="130" height="56" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="1005.0" y="254.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">discounts</text>
+<text x="1005.0" y="272.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0f172a">«opcional»</text>
+</svg>
